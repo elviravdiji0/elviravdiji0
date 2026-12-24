@@ -2,7 +2,7 @@
   <img src="banner.svg" width="100%" alt="Elvir Avdiji, Junior Software Engineer at Lucky Media. Fast, accessible websites with Next.js and Astro.">
 </a>
 
-Hi, I'm Elvir. I build websites at [Lucky Media](https://www.luckymedia.dev) in Gostivar, North Macedonia, and
+Hi, I'm Elvir. I build websites at [Lucky Media](https://www.luckymedia.dev) or [@lucky-media](/../../../../lucky-media) in Gostivar, North Macedonia, and
 study Computer Science at [SEEU](https://www.seeu.edu.mk). I wrote my first HTML in 2020. A `<marquee>` was
 involved. We don't talk about it.
 
